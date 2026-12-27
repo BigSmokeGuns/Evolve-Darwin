@@ -1,0 +1,46 @@
+{
+  "version": "1.2",
+  "name": "Evolve",
+  "app_name": "PvZ2 Evolve",
+  "package": "com.ea.game.pvz2_evo",
+  "version_code": 700,
+  "version_name": "1.2.evo",
+  "base_version": "10.0.1",
+  "obb_name": "main.700.com.ea.game.pvz2_evo.obb",
+  "apk_sha256": "57e59d0e0ce9ef5646157e4410796d87dd2b3df49b156af855944d32f09c35e8",
+  "apk_size": 32628555,
+  "obb_sha256": "baba52c0b07dd7491492a049b7ff720e4e8785cdb4f7ff5540bc3c6f84a6cfad",
+  "obb_size": 897302528,
+  "inputs": {
+    "release": "build-inputs",
+    "apk_asset": "1.2_Evolve_10.05.APK",
+    "obb_asset": "main.700.com.ea.game.pvz2_evo.obb",
+    "note": "Private draft release for CI."
+  },
+  "libs": [
+    "libc++_shared",
+    "libNimble",
+    "libPVZ2",
+    "libPVZ2EVO",
+    "libTonyProject"
+  ],
+  "libs_sha256": {
+    "libc++_shared.so": "41447603146d9d2c88b70a053eca4f47a48d8018c1256ed5ac294ccd13e81396",
+    "libcrashlytics-common.so": "992a680b660320e22e4f5ec4061ad71c3d6cd660bb6ce4490a5cd04cff640758",
+    "libcrashlytics-handler.so": "55e322cfdfcc8b966b3acccf25f9dc6b5769237a4e9122626b20dcc6b46558bc",
+    "libcrashlytics-trampoline.so": "3bb0f74c299f96b74a67f8f0d159bb7d779ce1d232c24cc23bd567ff477e2d29",
+    "libcrashlytics.so": "c0a52f6494f460ed5fb4acc902371826acfd32c670dff72ef2e0934d5f9ebd91",
+    "libNimble.so": "43586263eaba06b7a4cfb5528bffaefdff2ee8dc21589958d16476a7b92d3ac7",
+    "libPVZ2.so": "0cbe507b2506ba592f139df56ae1b25377511bae34f598ecda20a4e863b6e015",
+    "libPVZ2EVO.so": "58f44aa2f439ec75214098d0a4cb4c8a0a4d43f523e7a22dd53fadd4ca8fccd1",
+    "libTonyProject.so": "d1f40648d46f6bacf5a526c65486298cbf40f4beb7386b7e849f556730421f82"
+  },
+  "mod_lib": null,
+  "cdn_url": null,
+  "cdn_runtime_base": null,
+  "notes": [
+    "Original mod authors: 某个Tony, 佳坤2014, 榆木鸽瘩. Port author: BigSmokeGuns.",
+    "Official QQ community: 169450157.",
+    "Both native mod libraries are loaded from the pinned APK."
+  ]
+}
