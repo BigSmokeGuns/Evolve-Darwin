@@ -44,7 +44,7 @@ mod 由原作者制作；本移植由移植作者制作。
 
 ## 状态
 
-初版移植正在开发。已核对原生库的驱动地址及钩子地址。Windows 冒烟测试和 iPhone/iPad 真机验收待完成。
+初版移植 0.1.0 已从同一提交 `08c3237` 完成双平台构建。Windows 首启、缓存启动和更新启动冒烟测试均通过，本机验证独立设置工具、两项游戏文件导入以及暂停键修改和恢复，用户确认 Windows 版可玩。iPhone/iPad 真机验收待完成，两份 Slim 安装包已汇集到私有仓库的发布草稿。
 
 ## 安装游戏
 
@@ -54,7 +54,7 @@ mod 由原作者制作；本移植由移植作者制作。
 
 所需文件为 `1.2_Evolve_10.05.APK`（32,628,555 字节）和 `main.700.com.ea.game.pvz2_evo.obb`（897,302,528 字节），导入时按 `data/game-1.2.json` 校验 SHA-256。
 
-**Windows x64**（待验收）：解压 ZIP，打开 `PvZ2 Evolve Settings.exe` 的文件页导入 APK 和 OBB，也可手动放到 `Game/pvz2.apk` 和 `Game/main.700.com.ea.game.pvz2_evo.obb`。启动 `PvZ2 Evolve.exe` 后等待第一次重编译。存档位于 `data/sdcard/Android/data/com.ea.game.pvz2_evo/files/No_Backup`，日志位于 `data/pvz2.log`。默认按键为 1 2 3 4 Q W E R 5 T 选择种子包，S 铲子，Esc 暂停，F11 全屏。
+**Windows x64**：解压 ZIP，打开 `PvZ2 Evolve Settings.exe` 的文件页导入 APK 和 OBB，也可手动放到 `Game/pvz2.apk` 和 `Game/main.700.com.ea.game.pvz2_evo.obb`。启动 `PvZ2 Evolve.exe` 后等待第一次重编译。存档位于 `data/sdcard/Android/data/com.ea.game.pvz2_evo/files/No_Backup`，日志位于 `data/pvz2.log`。默认按键为 1 2 3 4 Q W E R 5 T 选择种子包，S 铲子，Esc 暂停，F11 全屏。
 
 **iPhone/iPad**（待验收）：自行签名安装 IPA，首次启动依次导入 APK 和 OBB。亦可自行通过文件 App 或 Finder 放至 `Documents/pvz2.apk` 和 `Documents/obb/main.700.com.ea.game.pvz2_evo.obb`。日志和游戏数据保存在 Documents 内。
 

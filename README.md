@@ -44,7 +44,7 @@ See the [Releases](https://github.com/BigSmokeGuns/Evolve-Darwin/releases) page 
 
 ## Status
 
-Initial port in development. Native game and hook addresses have been checked against the pinned Android build. Windows smoke testing and iPhone/iPad device verification are pending.
+Initial port 0.1.0. Both platforms built successfully from commit `08c3237`. Windows cold start, cached start, and update smoke tests passed. The standalone settings tool was checked locally, including both game imports and editing/resetting the pause key. The user confirmed Windows is playable. iPhone/iPad device verification is pending. Both Slim packages are available in the private release draft.
 
 ## Installing the game
 
@@ -54,7 +54,7 @@ Official QQ group: 169450157.
 
 Required files: `1.2_Evolve_10.05.APK` (32,628,555 bytes) and `main.700.com.ea.game.pvz2_evo.obb` (897,302,528 bytes). SHA-256 is checked against `data/game-1.2.json`.
 
-**Windows x64** (pending verification): extract the ZIP, use `PvZ2 Evolve Settings.exe` → Files to import both files, or place them at `Game/pvz2.apk` and `Game/main.700.com.ea.game.pvz2_evo.obb`. Launch `PvZ2 Evolve.exe` and allow first-run recompilation. Saves: `data/sdcard/Android/data/com.ea.game.pvz2_evo/files/No_Backup`; logs: `data/pvz2.log`. Default keys: 1 2 3 4 Q W E R 5 T for seeds, S shovel, Esc pause, F11 fullscreen.
+**Windows x64**: extract the ZIP, use `PvZ2 Evolve Settings.exe` → Files to import both files, or place them at `Game/pvz2.apk` and `Game/main.700.com.ea.game.pvz2_evo.obb`. Launch `PvZ2 Evolve.exe` and allow first-run recompilation. Saves: `data/sdcard/Android/data/com.ea.game.pvz2_evo/files/No_Backup`; logs: `data/pvz2.log`. Default keys: 1 2 3 4 Q W E R 5 T for seeds, S shovel, Esc pause, F11 fullscreen.
 
 **iPhone/iPad** (pending verification): sign and install the IPA, then select the APK and OBB on first launch. You can also place them under `Documents/pvz2.apk` and `Documents/obb/main.700.com.ea.game.pvz2_evo.obb` in Files/Finder. Logs and game data reside under Documents.
 
