@@ -26,7 +26,7 @@ PvZ2 Evolve 1.2 on iPhone / iPad (iOS 15.5+) and Windows x64. The game's Android
 ahead of time into ordinary code for each system, so it runs like any other app.
 
 - Game version: 1.2
-- App version: 0.1.0
+- App version: 0.1.1
 - Platforms: iPhone / iPad (iOS 15.5+) and Windows x64
 - Includes game files (APK/OBB) in the download: **no**
 
@@ -37,7 +37,7 @@ The Slim releases require your own Evolve 1.2 (1.2.evo, Android base 10.0.1) APK
 | Kind | Version | Author |
 |---|---|---|
 | Game (mod) | 1.2 | 某个Tony、佳坤2014、榆木鸽瘩 |
-| Port app | 0.1.0 | BigSmokeGuns |
+| Port app | 0.1.1 | BigSmokeGuns |
 
 The mod's author made the game modification; the port author made this Apple/Windows port.
 See the [Releases](https://github.com/BigSmokeGuns/Evolve-Darwin/releases) page for each version's notes.

@@ -26,7 +26,7 @@ PvZ2 Evolve 1.2 的 iPhone / iPad (iOS 15.5+) and Windows x64 版。游戏自己
 像任何其他应用一样运行。
 
 - 游戏版本：1.2
-- 应用版本：0.1.0
+- 应用版本：0.1.1
 - 平台：iPhone / iPad (iOS 15.5+) and Windows x64
 - 下载包里是否包含游戏文件（APK/OBB）：**no**
 
@@ -37,7 +37,7 @@ Slim 包需要自行准备 Evolve 1.2（1.2.evo，安卓基座 10.0.1）的 APK 
 | 类别 | 版本 | 作者 |
 |---|---|---|
 | 游戏（mod） | 1.2 | 某个Tony、佳坤2014、榆木鸽瘩 |
-| 移植应用 | 0.1.0 | BigSmokeGuns |
+| 移植应用 | 0.1.1 | BigSmokeGuns |
 
 mod 由原作者制作；本移植由移植作者制作。
 每个版本的更新说明见 [Releases](https://github.com/BigSmokeGuns/Evolve-Darwin/releases) 页面。
